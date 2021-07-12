@@ -5,7 +5,7 @@
 
 3. Click "Add a new library"
 4. Select "Download manually tab" 
-5. Paste URL to [ZIP file address](../archive/refs/heads/master.zip)
+5. Paste URL to [ZIP file address](../archive/refs/heads/main.zip)
 6. Click to "Download Library"
 
 ... or you can see in the [video](https://youtu.be/sAKdfA6fqRc)
